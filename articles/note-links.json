@@ -1,5 +1,115 @@
 [
   {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年11月30日 統馬式｜大井12R",
+    "url": "https://note.com/food_mogmog/n/n259590b45fa1",
+    "published_at": "2026-11-30T09:12:00+09:00",
+    "races": [
+      "大井12R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年11月30日 統馬式｜金沢10R",
+    "url": "https://note.com/food_mogmog/n/n8a64843cae4f",
+    "published_at": "2026-11-30T09:07:00+09:00",
+    "races": [
+      "金沢10R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年11月30日 統馬式｜大井4R",
+    "url": "https://note.com/food_mogmog/n/n718b276b2238",
+    "published_at": "2026-11-30T08:59:00+09:00",
+    "races": [
+      "大井4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "11月30日　明翔の金沢6R｜Ｃ１十",
+    "url": "https://note.com/food_mogmog/n/nf1b14851e4cc",
+    "published_at": "2026-11-30T08:55:00+09:00",
+    "races": [
+      "金沢6R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年11月30日 統馬式｜金沢4R",
+    "url": "https://note.com/food_mogmog/n/nc0a87a1c2e6d",
+    "published_at": "2026-11-30T08:46:00+09:00",
+    "races": [
+      "金沢4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "11月30日　明翔の金沢4R｜第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
+    "url": "https://note.com/food_mogmog/n/nf1424aa7eaab",
+    "published_at": "2026-11-30T08:42:00+09:00",
+    "races": [
+      "金沢4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "馬究式",
+    "price": 0,
+    "title": "金沢4R 第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
+    "url": "https://note.com/food_mogmog/n/n3d1b39cac7f0",
+    "published_at": "2026-11-30T08:37:00+09:00",
+    "races": [
+      "金沢4R"
+    ],
+    "kind": "単独・無料補填・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 298,
+    "title": "2026年11月30日 統馬式｜東京1R",
+    "url": "https://note.com/food_mogmog/n/ne16fd8d1ec30",
+    "published_at": "2026-11-30T08:35:00+09:00",
+    "races": [
+      "東京1R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 298,
+    "title": "11月30日　明翔の東京1R｜2歳未勝利",
+    "url": "https://note.com/food_mogmog/n/n8e40ebaa9494",
+    "published_at": "2026-11-30T08:29:00+09:00",
+    "races": [
+      "東京1R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "馬究式",
+    "price": 298,
+    "title": "東京1R 2歳未勝利",
+    "url": "https://note.com/food_mogmog/n/n5900f69c4807",
+    "published_at": "2026-11-30T08:22:00+09:00",
+    "races": [
+      "東京1R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
     "model": "馬究",
     "price": 0,
     "title": "【結果検証】11月28日 馬究3方式の成績",
