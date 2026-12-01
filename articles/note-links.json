@@ -1,17 +1,102 @@
 [
   {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月30日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n23448d4771dc",
-    "published_at": "2026-12-01T10:10:00+09:00",
+    "model": "明翔式",
+    "price": 398,
+    "title": "【12月2日・明翔式】大井11R 勝島王冠３上オープン重賞｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/nbb2a18fb81ab",
+    "published_at": "2026-12-02T08:42:00+09:00",
     "races": [
-      "東京",
-      "水沢",
-      "金沢",
-      "大井"
+      "大井11R"
     ],
-    "kind": "無料・結果検証"
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "【12月2日・明翔式】園田11R 地鶏日本一の徳島阿波尾鶏杯Ｂ２一３歳以上｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/naa70aeb4c21a",
+    "published_at": "2026-12-02T08:39:00+09:00",
+    "races": [
+      "園田11R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月2日・統馬式】笠松11R 長良川温泉特別Ｂ１－１｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/n0e8ec652ff31",
+    "published_at": "2026-12-02T08:36:00+09:00",
+    "races": [
+      "笠松11R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月2日・統馬式】大井3R カナリア特別２歳選抜牝馬｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/n4a8b344a74d8",
+    "published_at": "2026-12-02T08:33:00+09:00",
+    "races": [
+      "大井3R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月2日・統馬式】園田9R Ｃ２一３歳以上｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/n3e2b8fc734fc",
+    "published_at": "2026-12-02T08:30:00+09:00",
+    "races": [
+      "園田9R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月2日・統馬式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/n7e9d6733e2d4",
+    "published_at": "2026-12-02T08:24:00+09:00",
+    "races": [
+      "園田4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "馬究式",
+    "price": 398,
+    "title": "【12月2日・馬究式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/n192ae299458c",
+    "published_at": "2026-12-02T08:15:00+09:00",
+    "races": [
+      "園田4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月2日・統馬式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/nb7bf84537fd3",
+    "published_at": "2026-12-02T08:09:00+09:00",
+    "races": [
+      "笠松2R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "馬究式",
+    "price": 398,
+    "title": "【12月2日・馬究式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
+    "url": "https://note.com/food_mogmog/n/nb4b49b6349de",
+    "published_at": "2026-12-02T07:57:00+09:00",
+    "races": [
+      "笠松2R"
+    ],
+    "kind": "単独・有料・研究参考予想"
   },
   {
     "model": "統馬式",
