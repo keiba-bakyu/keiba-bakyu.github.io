@@ -1,5 +1,95 @@
 [
   {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月1日・統馬式】金沢10R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/n38e10d94fc03",
+    "published_at": "2026-12-01T09:50:00+09:00",
+    "races": [
+      "金沢10R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月1日・統馬式】大井7R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/n148e6cfa3be2",
+    "published_at": "2026-12-01T09:44:00+09:00",
+    "races": [
+      "大井7R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月1日・統馬式】金沢5R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/nc7d3d65ffc3a",
+    "published_at": "2026-12-01T09:37:00+09:00",
+    "races": [
+      "金沢5R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月1日・統馬式】水沢8R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/nd0ad0cd492ac",
+    "published_at": "2026-12-01T09:31:00+09:00",
+    "races": [
+      "水沢8R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "【12月1日・統馬式】大井2R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/n0cde5b66016f",
+    "published_at": "2026-12-01T09:25:00+09:00",
+    "races": [
+      "大井2R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "【12月1日・明翔式】大井1R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/n86306f553fe7",
+    "published_at": "2026-12-01T09:19:00+09:00",
+    "races": [
+      "大井1R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "【12月1日・明翔式】水沢4R 複勝1点",
+    "url": "https://note.com/food_mogmog/n/nd656fe223707",
+    "published_at": "2026-12-01T09:13:00+09:00",
+    "races": [
+      "水沢4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "馬究式",
+    "price": 1389,
+    "title": "【12月1日・馬究式】大井1R・金沢5R・大井7R 3Rセット",
+    "url": "https://note.com/food_mogmog/n/nce5c39e8fa24",
+    "published_at": "2026-12-01T08:56:00+09:00",
+    "races": [
+      "大井1R",
+      "金沢5R",
+      "大井7R"
+    ],
+    "kind": "シリーズ・有料・研究参考予想"
+  },
+  {
     "model": "馬究",
     "price": 0,
     "title": "【結果検証】11月29日 馬究3方式の成績",
