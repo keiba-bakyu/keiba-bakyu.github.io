@@ -2,15 +2,48 @@
   {
     "model": "馬究",
     "price": 0,
-    "title": "【結果検証】12月2日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n0cfbe08172bf",
-    "published_at": "2026-12-03T10:26:00+09:00",
+    "title": "【結果検証】12月3日 馬究3方式の成績",
+    "url": "https://note.com/food_mogmog/n/n49214bb24434",
+    "published_at": "2026-12-04T10:13:00+09:00",
     "races": [
       "笠松",
       "園田",
       "大井"
     ],
     "kind": "無料・結果検証"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "2026年12月4日 明翔式｜大井8R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/n697928b590a7",
+    "published_at": "2026-12-04T09:25:00+09:00",
+    "races": [
+      "大井8R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年12月4日 統馬式｜園田8R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/n964ca130652a",
+    "published_at": "2026-12-04T09:07:00+09:00",
+    "races": [
+      "園田8R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "2026年12月4日 明翔式｜笠松7R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/n67533882055e",
+    "published_at": "2026-12-04T08:46:00+09:00",
+    "races": [
+      "笠松7R"
+    ],
+    "kind": "単独・有料・研究参考予想"
   },
   {
     "model": "明翔式",
