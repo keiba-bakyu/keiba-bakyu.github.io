@@ -1,5 +1,38 @@
 [
   {
+    "model": "明翔式",
+    "price": 398,
+    "title": "2026年12月5日 明翔式｜中山11R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/ne31894e116af",
+    "published_at": "2026-12-05T08:13:00+09:00",
+    "races": [
+      "中山11R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "明翔式",
+    "price": 398,
+    "title": "2026年12月5日 明翔式｜阪神11R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/n70f179dda003",
+    "published_at": "2026-12-05T08:06:00+09:00",
+    "races": [
+      "阪神11R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
+    "model": "統馬式",
+    "price": 398,
+    "title": "2026年12月5日 統馬式｜中京4R・複勝1点",
+    "url": "https://note.com/food_mogmog/n/n71c26ebb457b",
+    "published_at": "2026-12-05T07:58:00+09:00",
+    "races": [
+      "中京4R"
+    ],
+    "kind": "単独・有料・研究参考予想"
+  },
+  {
     "model": "馬究",
     "price": 0,
     "title": "【結果検証】12月3日 馬究3方式の成績",
