@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>馬究 会員ルーム</title>
+<style>
+  body{font-family:sans-serif;background:#0d1b2e;color:#f5f0e1;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  .box{background:#16283f;border:1px solid #d4af37;border-radius:12px;padding:32px 28px;max-width:360px;width:90%;text-align:center}
+  h1{color:#d4af37;font-size:22px;margin:0 0 8px}
+  p{font-size:14px;color:#cfc7ab}
+  input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border-radius:8px;border:1px solid #d4af37;background:#0d1b2e;color:#f5f0e1;margin:16px 0 12px}
+  button{width:100%;padding:12px;font-size:16px;border:none;border-radius:8px;background:#d4af37;color:#0d1b2e;font-weight:bold;cursor:pointer}
+  .err{color:#ff8a8a;font-size:14px;min-height:20px}
+</style>
+</head>
+<body>
+<div class="box" id="gate">
+  <h1>🏇 馬究 会員ルーム</h1>
+  <p>このページは暗号化されています。<br>パスワードを入力してください。</p>
+  <input type="password" id="pw" placeholder="パスワード" autocomplete="current-password">
+  <button id="open">開く</button>
+  <div class="err" id="err"></div>
+</div>
+<script>
+const SALT="MnHilx2OOT9dx/0dLakAHQ==", IV="Z4e13oZ7tphKFmh+", DATA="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", ITER=310000;
+const fromB64 = (s) => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function tryOpen() {
+  const pw = document.getElementById('pw').value;
+  const err = document.getElementById('err');
+  err.textContent = '';
+  try {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey(
+      {name:'PBKDF2', salt: fromB64(SALT), iterations: ITER, hash:'SHA-256'},
+      base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+    const plain = await crypto.subtle.decrypt({name:'AES-GCM', iv: fromB64(IV)}, key, fromB64(DATA));
+    document.body.innerHTML = new TextDecoder().decode(plain);
+    document.body.style.display = 'block';
+  } catch (e) {
+    err.textContent = 'パスワードが違います';
+  }
+}
+document.getElementById('open').addEventListener('click', tryOpen);
+document.getElementById('pw').addEventListener('keydown', (e) => { if (e.key === 'Enter') tryOpen(); });
+</script>
+</body>
+</html>
