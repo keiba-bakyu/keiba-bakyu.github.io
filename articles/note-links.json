@@ -1,859 +1,901 @@
 [
-    {"model": "馬究", "price": 0, "title": "【結果検証】12月7日 馬究3方式の成績", "url": "https://note.com/food_mogmog/n/n506f8fc09782", "published_at": "2026-12-08T10:01:00+09:00", "races": ["水沢", "船橋", "名古屋", "佐賀"], "kind": "無料・結果検証"},
-    {"model": "馬究", "price": 0, "title": "【結果検証】12月6日 馬究3方式の成績", "url": "https://note.com/food_mogmog/n/n8b201396d743", "published_at": "2026-12-07T10:01:00+09:00", "races": ["中山", "阪神", "中京", "高知", "佐賀"], "kind": "無料・結果検証"},  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】12月5日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/nfe31ecda4ca1",
-    "published_at": "2026-12-06T10:05:00+09:00",
-    "races": [
-      "中京",
-      "中山",
-      "阪神",
-      "高知",
-      "佐賀"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 0,
-    "title": "2026年12月6日 中京11R 第27回チャンピオンズカップ｜明翔式",
-    "url": "https://note.com/food_mogmog/n/n5c4e321bb9b7",
-    "published_at": "2026-12-06T08:04:00+09:00",
-    "races": [
-      "中京11R"
-    ],
-    "kind": "単独・無料補填"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】12月4日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/na92348116a65",
-    "published_at": "2026-12-05T10:05:00+09:00",
-    "races": [
-      "笠松",
-      "園田",
-      "大井"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "2026年12月5日 明翔式｜中山11R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/ne31894e116af",
-    "published_at": "2026-12-05T08:13:00+09:00",
-    "races": [
-      "中山11R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "2026年12月5日 明翔式｜阪神11R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n70f179dda003",
-    "published_at": "2026-12-05T08:06:00+09:00",
-    "races": [
-      "阪神11R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年12月5日 統馬式｜中京4R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n71c26ebb457b",
-    "published_at": "2026-12-05T07:58:00+09:00",
-    "races": [
-      "中京4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】12月3日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n49214bb24434",
-    "published_at": "2026-12-04T10:13:00+09:00",
-    "races": [
-      "笠松",
-      "園田",
-      "大井"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "2026年12月4日 明翔式｜大井8R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n697928b590a7",
-    "published_at": "2026-12-04T09:25:00+09:00",
-    "races": [
-      "大井8R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年12月4日 統馬式｜園田8R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n964ca130652a",
-    "published_at": "2026-12-04T09:07:00+09:00",
-    "races": [
-      "園田8R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "2026年12月4日 明翔式｜笠松7R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n67533882055e",
-    "published_at": "2026-12-04T08:46:00+09:00",
-    "races": [
-      "笠松7R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026年12月3日 明翔式3選｜笠松4R・園田6R・大井9R",
-    "url": "https://note.com/food_mogmog/n/n931320d3f936",
-    "published_at": "2026-12-03T09:22:00+09:00",
-    "races": [
-      "笠松4R",
-      "園田6R",
-      "大井9R"
-    ],
-    "kind": "シリーズ・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 398,
-    "title": "2026年12月3日 馬究式｜大井7R・複勝1点",
-    "url": "https://note.com/food_mogmog/n/n4f5e1cea983e",
-    "published_at": "2026-12-03T08:13:00+09:00",
-    "races": [
-      "大井7R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "【12月2日・明翔式】大井11R 勝島王冠３上オープン重賞｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/nbb2a18fb81ab",
-    "published_at": "2026-12-02T08:42:00+09:00",
-    "races": [
-      "大井11R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "【12月2日・明翔式】園田11R 地鶏日本一の徳島阿波尾鶏杯Ｂ２一３歳以上｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/naa70aeb4c21a",
-    "published_at": "2026-12-02T08:39:00+09:00",
-    "races": [
-      "園田11R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月2日・統馬式】笠松11R 長良川温泉特別Ｂ１－１｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/n0e8ec652ff31",
-    "published_at": "2026-12-02T08:36:00+09:00",
-    "races": [
-      "笠松11R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月2日・統馬式】大井3R カナリア特別２歳選抜牝馬｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/n4a8b344a74d8",
-    "published_at": "2026-12-02T08:33:00+09:00",
-    "races": [
-      "大井3R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月2日・統馬式】園田9R Ｃ２一３歳以上｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/n3e2b8fc734fc",
-    "published_at": "2026-12-02T08:30:00+09:00",
-    "races": [
-      "園田9R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月2日・統馬式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/n7e9d6733e2d4",
-    "published_at": "2026-12-02T08:24:00+09:00",
-    "races": [
-      "園田4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 398,
-    "title": "【12月2日・馬究式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/n192ae299458c",
-    "published_at": "2026-12-02T08:15:00+09:00",
-    "races": [
-      "園田4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月2日・統馬式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/nb7bf84537fd3",
-    "published_at": "2026-12-02T08:09:00+09:00",
-    "races": [
-      "笠松2R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 398,
-    "title": "【12月2日・馬究式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
-    "url": "https://note.com/food_mogmog/n/nb4b49b6349de",
-    "published_at": "2026-12-02T07:57:00+09:00",
-    "races": [
-      "笠松2R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月1日・統馬式】金沢10R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/n38e10d94fc03",
-    "published_at": "2026-12-01T09:50:00+09:00",
-    "races": [
-      "金沢10R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月1日・統馬式】大井7R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/n148e6cfa3be2",
-    "published_at": "2026-12-01T09:44:00+09:00",
-    "races": [
-      "大井7R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月1日・統馬式】金沢5R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/nc7d3d65ffc3a",
-    "published_at": "2026-12-01T09:37:00+09:00",
-    "races": [
-      "金沢5R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月1日・統馬式】水沢8R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/nd0ad0cd492ac",
-    "published_at": "2026-12-01T09:31:00+09:00",
-    "races": [
-      "水沢8R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "【12月1日・統馬式】大井2R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/n0cde5b66016f",
-    "published_at": "2026-12-01T09:25:00+09:00",
-    "races": [
-      "大井2R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "【12月1日・明翔式】大井1R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/n86306f553fe7",
-    "published_at": "2026-12-01T09:19:00+09:00",
-    "races": [
-      "大井1R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "【12月1日・明翔式】水沢4R 複勝1点",
-    "url": "https://note.com/food_mogmog/n/nd656fe223707",
-    "published_at": "2026-12-01T09:13:00+09:00",
-    "races": [
-      "水沢4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 1389,
-    "title": "【12月1日・馬究式】大井1R・金沢5R・大井7R 3Rセット",
-    "url": "https://note.com/food_mogmog/n/nce5c39e8fa24",
-    "published_at": "2026-12-01T08:56:00+09:00",
-    "races": [
-      "大井1R",
-      "金沢5R",
-      "大井7R"
-    ],
-    "kind": "シリーズ・有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月29日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n963ff0ef7337",
-    "published_at": "2026-11-30T10:13:00+09:00",
-    "races": [
-      "東京",
-      "京都",
-      "水沢",
-      "金沢",
-      "高知",
-      "佐賀"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年11月30日 統馬式｜大井12R",
-    "url": "https://note.com/food_mogmog/n/n259590b45fa1",
-    "published_at": "2026-11-30T09:12:00+09:00",
-    "races": [
-      "大井12R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年11月30日 統馬式｜金沢10R",
-    "url": "https://note.com/food_mogmog/n/n8a64843cae4f",
-    "published_at": "2026-11-30T09:07:00+09:00",
-    "races": [
-      "金沢10R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年11月30日 統馬式｜大井4R",
-    "url": "https://note.com/food_mogmog/n/n718b276b2238",
-    "published_at": "2026-11-30T08:59:00+09:00",
-    "races": [
-      "大井4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "11月30日　明翔の金沢6R｜Ｃ１十",
-    "url": "https://note.com/food_mogmog/n/nf1b14851e4cc",
-    "published_at": "2026-11-30T08:55:00+09:00",
-    "races": [
-      "金沢6R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 398,
-    "title": "2026年11月30日 統馬式｜金沢4R",
-    "url": "https://note.com/food_mogmog/n/nc0a87a1c2e6d",
-    "published_at": "2026-11-30T08:46:00+09:00",
-    "races": [
-      "金沢4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "11月30日　明翔の金沢4R｜第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
-    "url": "https://note.com/food_mogmog/n/nf1424aa7eaab",
-    "published_at": "2026-11-30T08:42:00+09:00",
-    "races": [
-      "金沢4R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 0,
-    "title": "金沢4R 第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
-    "url": "https://note.com/food_mogmog/n/n3d1b39cac7f0",
-    "published_at": "2026-11-30T08:37:00+09:00",
-    "races": [
-      "金沢4R"
-    ],
-    "kind": "単独・無料補填・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 298,
-    "title": "2026年11月30日 統馬式｜東京1R",
-    "url": "https://note.com/food_mogmog/n/ne16fd8d1ec30",
-    "published_at": "2026-11-30T08:35:00+09:00",
-    "races": [
-      "東京1R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 298,
-    "title": "11月30日　明翔の東京1R｜2歳未勝利",
-    "url": "https://note.com/food_mogmog/n/n8e40ebaa9494",
-    "published_at": "2026-11-30T08:29:00+09:00",
-    "races": [
-      "東京1R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 298,
-    "title": "東京1R 2歳未勝利",
-    "url": "https://note.com/food_mogmog/n/n5900f69c4807",
-    "published_at": "2026-11-30T08:22:00+09:00",
-    "races": [
-      "東京1R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月28日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n262be33e9214",
-    "published_at": "2026-11-29T10:08:00+09:00",
-    "races": [
-      "東京",
-      "京都",
-      "帯広",
-      "高知",
-      "佐賀"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月27日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/ncb798f4ce552",
-    "published_at": "2026-11-28T10:02:00+09:00",
-    "races": [
-      "園田",
-      "浦和",
-      "名古屋"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月26日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n24d5723838a0",
-    "published_at": "2026-11-27T10:01:00+09:00",
-    "races": [
-      "園田",
-      "浦和",
-      "金沢",
-      "名古屋"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026-11-27 明翔式｜園田9R・浦和9R",
-    "url": "https://note.com/food_mogmog/n/n557e3851672e",
-    "published_at": "2026-11-27T09:49:00+09:00",
-    "races": [
-      "園田9R",
-      "浦和9R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 398,
-    "title": "2026-11-27 馬究式｜浦和9R ワイド",
-    "url": "https://note.com/food_mogmog/n/n54e0c4b5f995",
-    "published_at": "2026-11-27T08:27:00+09:00",
-    "races": [
-      "浦和9R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月25日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n98ad32e31376",
-    "published_at": "2026-11-26T10:01:00+09:00",
-    "races": [
-      "園田",
-      "浦和",
-      "名古屋"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 398,
-    "title": "【2026年11月26日・明翔式】浦和8R 単勝1点",
-    "url": "https://note.com/food_mogmog/n/n41d86466fb2c",
-    "published_at": "2026-11-26T08:14:00+09:00",
-    "races": [
-      "浦和8R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "【2026年11月26日・明翔式】浦和8R・園田11R・名古屋11R",
-    "url": "https://note.com/food_mogmog/n/n8042a687abaa",
-    "published_at": "2026-11-26T08:00:00+09:00",
-    "races": [
-      "浦和8R",
-      "園田11R",
-      "名古屋11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月24日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n4fcbf2a15bae",
-    "published_at": "2026-11-25T10:05:00+09:00",
-    "races": [
-      "水沢",
-      "浦和",
-      "名古屋"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "【11月25日・明翔式】園田11R・浦和11R・名古屋8R",
-    "url": "https://note.com/food_mogmog/n/n35c3aec2d260",
-    "published_at": "2026-11-25T08:08:00+09:00",
-    "races": [
-      "園田11R",
-      "浦和11R",
-      "名古屋8R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月23日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n5d8cc20e2f7e",
-    "published_at": "2026-11-24T10:11:00+09:00",
-    "races": [
-      "水沢",
-      "福島",
-      "東京",
-      "金沢",
-      "佐賀"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月22日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n1487e27fc894",
-    "published_at": "2026-11-23T10:09:00+09:00",
-    "races": [
-      "京都",
-      "東京",
-      "高知"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月21日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n63c7e64d3cbc",
-    "published_at": "2026-11-22T10:02:00+09:00",
-    "races": [
-      "京都",
-      "福島"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "馬究",
-    "price": 0,
-    "title": "【結果検証】11月20日 馬究3方式の成績",
-    "url": "https://note.com/food_mogmog/n/n3106d8994ce4",
-    "published_at": "2026-11-21T10:02:00+09:00",
-    "races": [
-      "大井",
-      "笠松",
-      "園田"
-    ],
-    "kind": "無料・結果検証"
-  },
-  {
-    "model": "統馬式",
-    "price": 999,
-    "title": "2026年11月20日 統馬式｜大井11R・笠松10R・園田11R",
-    "url": "https://note.com/food_mogmog/n/nf3ec6a4e52ca",
-    "published_at": "2026-11-20T08:45:00+09:00",
-    "races": [
-      "大井11R",
-      "笠松10R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026年11月20日｜明翔式 大井・笠松・園田の3場メイン",
-    "url": "https://note.com/food_mogmog/n/n9faa3a4cec84",
-    "published_at": "2026-11-20T08:36:00+09:00",
-    "races": [
-      "大井11R",
-      "笠松11R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 1389,
-    "title": "2026年11月20日 馬究式｜笠松3R・10R、大井4R＋参考2R",
-    "url": "https://note.com/food_mogmog/n/nc4fa880d7ea0",
-    "published_at": "2026-11-20T08:28:00+09:00",
-    "races": [
-      "笠松3R",
-      "笠松10R",
-      "大井4R"
-    ],
-    "reference_races": [
-      "園田8R",
-      "大井12R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 999,
-    "title": "2026年11月19日 統馬式｜大井ローズベール賞・笠松グランプリ・園田11R",
-    "url": "https://note.com/food_mogmog/n/n38f98668cca2",
-    "published_at": "2026-11-19T09:41:00+09:00",
-    "races": [
-      "大井11R",
-      "笠松11R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026年11月19日｜明翔式 笠松グランプリと3場のメイン",
-    "url": "https://note.com/food_mogmog/n/nbe411f3d26d4",
-    "published_at": "2026-11-19T09:39:00+09:00",
-    "races": [
-      "大井11R",
-      "笠松11R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 1389,
-    "title": "2026年11月19日 馬究式｜大井5R・笠松2R・園田10R＋参考2R",
-    "url": "https://note.com/food_mogmog/n/nc29d10fbced5",
-    "published_at": "2026-11-19T09:35:00+09:00",
-    "races": [
-      "大井5R",
-      "笠松2R",
-      "園田10R"
-    ],
-    "reference_races": [
-      "大井7R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 999,
-    "title": "2026年11月18日 統馬式｜大井11R・笠松10R・園田11R",
-    "url": "https://note.com/food_mogmog/n/n872e4c31954f",
-    "published_at": "2026-11-18T09:11:50+09:00",
-    "races": [
-      "大井11R",
-      "笠松10R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026年11月18日 明翔式｜大井11R・笠松5R・園田11R",
-    "url": "https://note.com/food_mogmog/n/n0e9c3d4961cd",
-    "published_at": "2026-11-18T09:05:10+09:00",
-    "races": [
-      "大井11R",
-      "笠松5R",
-      "園田11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 1389,
-    "title": "2026年11月18日 馬究式｜園田11R・大井5R・大井12R＋おまけ2R",
-    "url": "https://note.com/food_mogmog/n/n4b8e0597a24e",
-    "published_at": "2026-11-18T09:00:55+09:00",
-    "races": [
-      "園田11R",
-      "大井5R",
-      "大井12R"
-    ],
-    "reference_races": [
-      "園田2R",
-      "大井10R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "統馬式",
-    "price": 999,
-    "title": "2026年11月17日 統馬式｜水沢4R・大井11R・金沢6R",
-    "url": "https://note.com/food_mogmog/n/n856e8dce01a1",
-    "published_at": "2026-11-17T09:45:00+09:00",
-    "races": [
-      "水沢4R",
-      "大井11R",
-      "金沢6R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "明翔式",
-    "price": 888,
-    "title": "2026年11月17日 明翔式｜水沢11R・大井7R・金沢ヤングチャンピオン",
-    "url": "https://note.com/food_mogmog/n/n60b336042e0c",
-    "published_at": "2026-11-17T09:19:00+09:00",
-    "races": [
-      "水沢11R",
-      "大井7R",
-      "金沢11R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 1389,
-    "title": "2026年11月17日 馬究式｜金沢5R・金沢6R・大井7R＋参考2R",
-    "url": "https://note.com/food_mogmog/n/n1be5dd135c16",
-    "published_at": "2026-11-17T14:43:00+09:00",
-    "races": [
-      "金沢5R",
-      "金沢6R",
-      "大井7R"
-    ],
-    "reference_races": [
-      "金沢4R",
-      "大井9R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "玄馬の穴監査",
-    "price": 777,
-    "title": "2026年11月17日｜玄馬の穴監査・午後の2頭",
-    "url": "https://note.com/food_mogmog/n/n44cecdb1ef32",
-    "published_at": "2026-11-17T15:26:00+09:00",
-    "races": [
-      "水沢8R",
-      "金沢8R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 2500,
-    "title": "2026年11月17日 馬究式｜金沢・未発走レースの総合見解",
-    "url": "https://note.com/food_mogmog/n/nbaff40fa0b01",
-    "published_at": "2026-11-17T17:07:00+09:00",
-    "races": [
-      "金沢6R",
-      "金沢7R",
-      "金沢8R",
-      "金沢9R",
-      "金沢10R",
-      "金沢11R",
-      "金沢12R"
-    ],
-    "kind": "有料・研究参考予想"
-  },
-  {
-    "model": "馬究式",
-    "price": 999,
-    "title": "2026年11月17日 馬究式｜大井・未発走レースの総合見解",
-    "url": "https://note.com/food_mogmog/n/n81845ea44170",
-    "published_at": "2026-11-17T17:16:00+09:00",
-    "races": [
-      "大井6R",
-      "大井7R",
-      "大井8R",
-      "大井9R",
-      "大井10R",
-      "大井11R",
-      "大井12R"
-    ],
-    "kind": "有料・研究参考予想"
-  }
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月8日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n1e9261d8be1c",
+  "published_at": "2026-12-09T10:00:00+09:00",
+  "races": [
+   "水沢",
+   "船橋",
+   "金沢",
+   "名古屋"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月7日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n506f8fc09782",
+  "published_at": "2026-12-08T10:01:00+09:00",
+  "races": [
+   "水沢",
+   "船橋",
+   "名古屋",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月6日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n8b201396d743",
+  "published_at": "2026-12-07T10:01:00+09:00",
+  "races": [
+   "中山",
+   "阪神",
+   "中京",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月5日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/nfe31ecda4ca1",
+  "published_at": "2026-12-06T10:05:00+09:00",
+  "races": [
+   "中京",
+   "中山",
+   "阪神",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 0,
+  "title": "2026年12月6日 中京11R 第27回チャンピオンズカップ｜明翔式",
+  "url": "https://note.com/food_mogmog/n/n5c4e321bb9b7",
+  "published_at": "2026-12-06T08:04:00+09:00",
+  "races": [
+   "中京11R"
+  ],
+  "kind": "単独・無料補填"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月4日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/na92348116a65",
+  "published_at": "2026-12-05T10:05:00+09:00",
+  "races": [
+   "笠松",
+   "園田",
+   "大井"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "2026年12月5日 明翔式｜中山11R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/ne31894e116af",
+  "published_at": "2026-12-05T08:13:00+09:00",
+  "races": [
+   "中山11R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "2026年12月5日 明翔式｜阪神11R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n70f179dda003",
+  "published_at": "2026-12-05T08:06:00+09:00",
+  "races": [
+   "阪神11R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年12月5日 統馬式｜中京4R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n71c26ebb457b",
+  "published_at": "2026-12-05T07:58:00+09:00",
+  "races": [
+   "中京4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月3日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n49214bb24434",
+  "published_at": "2026-12-04T10:13:00+09:00",
+  "races": [
+   "笠松",
+   "園田",
+   "大井"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "2026年12月4日 明翔式｜大井8R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n697928b590a7",
+  "published_at": "2026-12-04T09:25:00+09:00",
+  "races": [
+   "大井8R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年12月4日 統馬式｜園田8R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n964ca130652a",
+  "published_at": "2026-12-04T09:07:00+09:00",
+  "races": [
+   "園田8R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "2026年12月4日 明翔式｜笠松7R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n67533882055e",
+  "published_at": "2026-12-04T08:46:00+09:00",
+  "races": [
+   "笠松7R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026年12月3日 明翔式3選｜笠松4R・園田6R・大井9R",
+  "url": "https://note.com/food_mogmog/n/n931320d3f936",
+  "published_at": "2026-12-03T09:22:00+09:00",
+  "races": [
+   "笠松4R",
+   "園田6R",
+   "大井9R"
+  ],
+  "kind": "シリーズ・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 398,
+  "title": "2026年12月3日 馬究式｜大井7R・複勝1点",
+  "url": "https://note.com/food_mogmog/n/n4f5e1cea983e",
+  "published_at": "2026-12-03T08:13:00+09:00",
+  "races": [
+   "大井7R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "【12月2日・明翔式】大井11R 勝島王冠３上オープン重賞｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/nbb2a18fb81ab",
+  "published_at": "2026-12-02T08:42:00+09:00",
+  "races": [
+   "大井11R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "【12月2日・明翔式】園田11R 地鶏日本一の徳島阿波尾鶏杯Ｂ２一３歳以上｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/naa70aeb4c21a",
+  "published_at": "2026-12-02T08:39:00+09:00",
+  "races": [
+   "園田11R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月2日・統馬式】笠松11R 長良川温泉特別Ｂ１－１｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/n0e8ec652ff31",
+  "published_at": "2026-12-02T08:36:00+09:00",
+  "races": [
+   "笠松11R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月2日・統馬式】大井3R カナリア特別２歳選抜牝馬｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/n4a8b344a74d8",
+  "published_at": "2026-12-02T08:33:00+09:00",
+  "races": [
+   "大井3R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月2日・統馬式】園田9R Ｃ２一３歳以上｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/n3e2b8fc734fc",
+  "published_at": "2026-12-02T08:30:00+09:00",
+  "races": [
+   "園田9R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月2日・統馬式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/n7e9d6733e2d4",
+  "published_at": "2026-12-02T08:24:00+09:00",
+  "races": [
+   "園田4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 398,
+  "title": "【12月2日・馬究式】園田4R マルマク賞Ｃ３一３歳以上｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/n192ae299458c",
+  "published_at": "2026-12-02T08:15:00+09:00",
+  "races": [
+   "園田4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月2日・統馬式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/nb7bf84537fd3",
+  "published_at": "2026-12-02T08:09:00+09:00",
+  "races": [
+   "笠松2R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 398,
+  "title": "【12月2日・馬究式】笠松2R 笠松デビュー馬未勝利２歳４｜複勝1点",
+  "url": "https://note.com/food_mogmog/n/nb4b49b6349de",
+  "published_at": "2026-12-02T07:57:00+09:00",
+  "races": [
+   "笠松2R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月1日・統馬式】金沢10R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/n38e10d94fc03",
+  "published_at": "2026-12-01T09:50:00+09:00",
+  "races": [
+   "金沢10R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月1日・統馬式】大井7R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/n148e6cfa3be2",
+  "published_at": "2026-12-01T09:44:00+09:00",
+  "races": [
+   "大井7R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月1日・統馬式】金沢5R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/nc7d3d65ffc3a",
+  "published_at": "2026-12-01T09:37:00+09:00",
+  "races": [
+   "金沢5R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月1日・統馬式】水沢8R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/nd0ad0cd492ac",
+  "published_at": "2026-12-01T09:31:00+09:00",
+  "races": [
+   "水沢8R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "【12月1日・統馬式】大井2R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/n0cde5b66016f",
+  "published_at": "2026-12-01T09:25:00+09:00",
+  "races": [
+   "大井2R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "【12月1日・明翔式】大井1R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/n86306f553fe7",
+  "published_at": "2026-12-01T09:19:00+09:00",
+  "races": [
+   "大井1R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "【12月1日・明翔式】水沢4R 複勝1点",
+  "url": "https://note.com/food_mogmog/n/nd656fe223707",
+  "published_at": "2026-12-01T09:13:00+09:00",
+  "races": [
+   "水沢4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 1389,
+  "title": "【12月1日・馬究式】大井1R・金沢5R・大井7R 3Rセット",
+  "url": "https://note.com/food_mogmog/n/nce5c39e8fa24",
+  "published_at": "2026-12-01T08:56:00+09:00",
+  "races": [
+   "大井1R",
+   "金沢5R",
+   "大井7R"
+  ],
+  "kind": "シリーズ・有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月29日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n963ff0ef7337",
+  "published_at": "2026-11-30T10:13:00+09:00",
+  "races": [
+   "東京",
+   "京都",
+   "水沢",
+   "金沢",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年11月30日 統馬式｜大井12R",
+  "url": "https://note.com/food_mogmog/n/n259590b45fa1",
+  "published_at": "2026-11-30T09:12:00+09:00",
+  "races": [
+   "大井12R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年11月30日 統馬式｜金沢10R",
+  "url": "https://note.com/food_mogmog/n/n8a64843cae4f",
+  "published_at": "2026-11-30T09:07:00+09:00",
+  "races": [
+   "金沢10R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年11月30日 統馬式｜大井4R",
+  "url": "https://note.com/food_mogmog/n/n718b276b2238",
+  "published_at": "2026-11-30T08:59:00+09:00",
+  "races": [
+   "大井4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "11月30日　明翔の金沢6R｜Ｃ１十",
+  "url": "https://note.com/food_mogmog/n/nf1b14851e4cc",
+  "published_at": "2026-11-30T08:55:00+09:00",
+  "races": [
+   "金沢6R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 398,
+  "title": "2026年11月30日 統馬式｜金沢4R",
+  "url": "https://note.com/food_mogmog/n/nc0a87a1c2e6d",
+  "published_at": "2026-11-30T08:46:00+09:00",
+  "races": [
+   "金沢4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "11月30日　明翔の金沢4R｜第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
+  "url": "https://note.com/food_mogmog/n/nf1424aa7eaab",
+  "published_at": "2026-11-30T08:42:00+09:00",
+  "races": [
+   "金沢4R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 0,
+  "title": "金沢4R 第２回上原亜衣生誕記念 ２０２６Ｃ１十二",
+  "url": "https://note.com/food_mogmog/n/n3d1b39cac7f0",
+  "published_at": "2026-11-30T08:37:00+09:00",
+  "races": [
+   "金沢4R"
+  ],
+  "kind": "単独・無料補填・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 298,
+  "title": "2026年11月30日 統馬式｜東京1R",
+  "url": "https://note.com/food_mogmog/n/ne16fd8d1ec30",
+  "published_at": "2026-11-30T08:35:00+09:00",
+  "races": [
+   "東京1R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 298,
+  "title": "11月30日　明翔の東京1R｜2歳未勝利",
+  "url": "https://note.com/food_mogmog/n/n8e40ebaa9494",
+  "published_at": "2026-11-30T08:29:00+09:00",
+  "races": [
+   "東京1R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 298,
+  "title": "東京1R 2歳未勝利",
+  "url": "https://note.com/food_mogmog/n/n5900f69c4807",
+  "published_at": "2026-11-30T08:22:00+09:00",
+  "races": [
+   "東京1R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月28日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n262be33e9214",
+  "published_at": "2026-11-29T10:08:00+09:00",
+  "races": [
+   "東京",
+   "京都",
+   "帯広",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月27日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/ncb798f4ce552",
+  "published_at": "2026-11-28T10:02:00+09:00",
+  "races": [
+   "園田",
+   "浦和",
+   "名古屋"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月26日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n24d5723838a0",
+  "published_at": "2026-11-27T10:01:00+09:00",
+  "races": [
+   "園田",
+   "浦和",
+   "金沢",
+   "名古屋"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026-11-27 明翔式｜園田9R・浦和9R",
+  "url": "https://note.com/food_mogmog/n/n557e3851672e",
+  "published_at": "2026-11-27T09:49:00+09:00",
+  "races": [
+   "園田9R",
+   "浦和9R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 398,
+  "title": "2026-11-27 馬究式｜浦和9R ワイド",
+  "url": "https://note.com/food_mogmog/n/n54e0c4b5f995",
+  "published_at": "2026-11-27T08:27:00+09:00",
+  "races": [
+   "浦和9R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月25日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n98ad32e31376",
+  "published_at": "2026-11-26T10:01:00+09:00",
+  "races": [
+   "園田",
+   "浦和",
+   "名古屋"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "【2026年11月26日・明翔式】浦和8R 単勝1点",
+  "url": "https://note.com/food_mogmog/n/n41d86466fb2c",
+  "published_at": "2026-11-26T08:14:00+09:00",
+  "races": [
+   "浦和8R"
+  ],
+  "kind": "単独・有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "【2026年11月26日・明翔式】浦和8R・園田11R・名古屋11R",
+  "url": "https://note.com/food_mogmog/n/n8042a687abaa",
+  "published_at": "2026-11-26T08:00:00+09:00",
+  "races": [
+   "浦和8R",
+   "園田11R",
+   "名古屋11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月24日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n4fcbf2a15bae",
+  "published_at": "2026-11-25T10:05:00+09:00",
+  "races": [
+   "水沢",
+   "浦和",
+   "名古屋"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "【11月25日・明翔式】園田11R・浦和11R・名古屋8R",
+  "url": "https://note.com/food_mogmog/n/n35c3aec2d260",
+  "published_at": "2026-11-25T08:08:00+09:00",
+  "races": [
+   "園田11R",
+   "浦和11R",
+   "名古屋8R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月23日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n5d8cc20e2f7e",
+  "published_at": "2026-11-24T10:11:00+09:00",
+  "races": [
+   "水沢",
+   "福島",
+   "東京",
+   "金沢",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月22日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n1487e27fc894",
+  "published_at": "2026-11-23T10:09:00+09:00",
+  "races": [
+   "京都",
+   "東京",
+   "高知"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月21日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n63c7e64d3cbc",
+  "published_at": "2026-11-22T10:02:00+09:00",
+  "races": [
+   "京都",
+   "福島"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】11月20日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n3106d8994ce4",
+  "published_at": "2026-11-21T10:02:00+09:00",
+  "races": [
+   "大井",
+   "笠松",
+   "園田"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "統馬式",
+  "price": 999,
+  "title": "2026年11月20日 統馬式｜大井11R・笠松10R・園田11R",
+  "url": "https://note.com/food_mogmog/n/nf3ec6a4e52ca",
+  "published_at": "2026-11-20T08:45:00+09:00",
+  "races": [
+   "大井11R",
+   "笠松10R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026年11月20日｜明翔式 大井・笠松・園田の3場メイン",
+  "url": "https://note.com/food_mogmog/n/n9faa3a4cec84",
+  "published_at": "2026-11-20T08:36:00+09:00",
+  "races": [
+   "大井11R",
+   "笠松11R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 1389,
+  "title": "2026年11月20日 馬究式｜笠松3R・10R、大井4R＋参考2R",
+  "url": "https://note.com/food_mogmog/n/nc4fa880d7ea0",
+  "published_at": "2026-11-20T08:28:00+09:00",
+  "races": [
+   "笠松3R",
+   "笠松10R",
+   "大井4R"
+  ],
+  "reference_races": [
+   "園田8R",
+   "大井12R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 999,
+  "title": "2026年11月19日 統馬式｜大井ローズベール賞・笠松グランプリ・園田11R",
+  "url": "https://note.com/food_mogmog/n/n38f98668cca2",
+  "published_at": "2026-11-19T09:41:00+09:00",
+  "races": [
+   "大井11R",
+   "笠松11R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026年11月19日｜明翔式 笠松グランプリと3場のメイン",
+  "url": "https://note.com/food_mogmog/n/nbe411f3d26d4",
+  "published_at": "2026-11-19T09:39:00+09:00",
+  "races": [
+   "大井11R",
+   "笠松11R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 1389,
+  "title": "2026年11月19日 馬究式｜大井5R・笠松2R・園田10R＋参考2R",
+  "url": "https://note.com/food_mogmog/n/nc29d10fbced5",
+  "published_at": "2026-11-19T09:35:00+09:00",
+  "races": [
+   "大井5R",
+   "笠松2R",
+   "園田10R"
+  ],
+  "reference_races": [
+   "大井7R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 999,
+  "title": "2026年11月18日 統馬式｜大井11R・笠松10R・園田11R",
+  "url": "https://note.com/food_mogmog/n/n872e4c31954f",
+  "published_at": "2026-11-18T09:11:50+09:00",
+  "races": [
+   "大井11R",
+   "笠松10R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026年11月18日 明翔式｜大井11R・笠松5R・園田11R",
+  "url": "https://note.com/food_mogmog/n/n0e9c3d4961cd",
+  "published_at": "2026-11-18T09:05:10+09:00",
+  "races": [
+   "大井11R",
+   "笠松5R",
+   "園田11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 1389,
+  "title": "2026年11月18日 馬究式｜園田11R・大井5R・大井12R＋おまけ2R",
+  "url": "https://note.com/food_mogmog/n/n4b8e0597a24e",
+  "published_at": "2026-11-18T09:00:55+09:00",
+  "races": [
+   "園田11R",
+   "大井5R",
+   "大井12R"
+  ],
+  "reference_races": [
+   "園田2R",
+   "大井10R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "統馬式",
+  "price": 999,
+  "title": "2026年11月17日 統馬式｜水沢4R・大井11R・金沢6R",
+  "url": "https://note.com/food_mogmog/n/n856e8dce01a1",
+  "published_at": "2026-11-17T09:45:00+09:00",
+  "races": [
+   "水沢4R",
+   "大井11R",
+   "金沢6R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "明翔式",
+  "price": 888,
+  "title": "2026年11月17日 明翔式｜水沢11R・大井7R・金沢ヤングチャンピオン",
+  "url": "https://note.com/food_mogmog/n/n60b336042e0c",
+  "published_at": "2026-11-17T09:19:00+09:00",
+  "races": [
+   "水沢11R",
+   "大井7R",
+   "金沢11R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 1389,
+  "title": "2026年11月17日 馬究式｜金沢5R・金沢6R・大井7R＋参考2R",
+  "url": "https://note.com/food_mogmog/n/n1be5dd135c16",
+  "published_at": "2026-11-17T14:43:00+09:00",
+  "races": [
+   "金沢5R",
+   "金沢6R",
+   "大井7R"
+  ],
+  "reference_races": [
+   "金沢4R",
+   "大井9R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "玄馬の穴監査",
+  "price": 777,
+  "title": "2026年11月17日｜玄馬の穴監査・午後の2頭",
+  "url": "https://note.com/food_mogmog/n/n44cecdb1ef32",
+  "published_at": "2026-11-17T15:26:00+09:00",
+  "races": [
+   "水沢8R",
+   "金沢8R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 2500,
+  "title": "2026年11月17日 馬究式｜金沢・未発走レースの総合見解",
+  "url": "https://note.com/food_mogmog/n/nbaff40fa0b01",
+  "published_at": "2026-11-17T17:07:00+09:00",
+  "races": [
+   "金沢6R",
+   "金沢7R",
+   "金沢8R",
+   "金沢9R",
+   "金沢10R",
+   "金沢11R",
+   "金沢12R"
+  ],
+  "kind": "有料・研究参考予想"
+ },
+ {
+  "model": "馬究式",
+  "price": 999,
+  "title": "2026年11月17日 馬究式｜大井・未発走レースの総合見解",
+  "url": "https://note.com/food_mogmog/n/n81845ea44170",
+  "published_at": "2026-11-17T17:16:00+09:00",
+  "races": [
+   "大井6R",
+   "大井7R",
+   "大井8R",
+   "大井9R",
+   "大井10R",
+   "大井11R",
+   "大井12R"
+  ],
+  "kind": "有料・研究参考予想"
+ }
 ]
