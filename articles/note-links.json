@@ -1,15 +1,19 @@
 [
-   {
-        "model": "明翔式",
-    "price": 298,
-    "title": "12月12日 明翔式｜佐賀7R 18:05 ワイド2点",
-    "url": "https://note.com/food_mogmog/n/n12d976bb6597",
-    "published_at": "2026-12-12T17:47:00+09:00",
-    "races": [
-     "佐賀7R"
-    ],
-    "kind": "単独・有料・研究参考予想"
-   },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月12日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/na7cef7c32cec",
+  "published_at": "2026-12-13T10:23:00+09:00",
+  "races": [
+   "阪神",
+   "中山",
+   "中京",
+   "佐賀",
+   "高知"
+  ],
+  "kind": "無料・結果検証"
+ },
  {
   "model": "馬究",
   "price": 0,
