@@ -2,6 +2,35 @@
  {
   "model": "馬究",
   "price": 0,
+  "title": "【結果検証】12月14日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/nd18abe44beba",
+  "published_at": "2026-12-15T11:47:00+09:00",
+  "races": [
+   "水沢",
+   "金沢",
+   "川崎"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月13日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n03b76e1a6e59",
+  "published_at": "2026-12-15T11:45:00+09:00",
+  "races": [
+   "中京",
+   "中山",
+   "阪神",
+   "金沢",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
   "title": "【結果検証】12月12日 馬究3方式の成績",
   "url": "https://note.com/food_mogmog/n/na7cef7c32cec",
   "published_at": "2026-12-13T10:23:00+09:00",
