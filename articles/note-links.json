@@ -1,6 +1,31 @@
 [
  {
-  "model": "馬究", "price": 0, "title": "【結果検証】12月15日 馬究3方式の成績", "url": "https://note.com/food_mogmog/n/nf5349fd23b69", "published_at": "2026-12-16T10:01:00+09:00", "races": ["水沢", "笠松", "金沢", "川崎"], "kind": "無料・結果検証" }, { "model": "馬究",
+  "model": "明翔式",
+  "price": 398,
+  "title": "2026年12月17日｜明翔式単独・園田11R ワイド3点",
+  "url": "https://note.com/food_mogmog/n/nbc590a5bdbb7",
+  "published_at": "2026-12-17T07:56:00+09:00",
+  "races": [
+   "園田11R"
+  ],
+  "kind": "単独・有料・明翔単独精査"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月15日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/nf5349fd23b69",
+  "published_at": "2026-12-16T10:01:00+09:00",
+  "races": [
+   "水沢",
+   "笠松",
+   "金沢",
+   "川崎"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
   "price": 0,
   "title": "【結果検証】12月14日 馬究3方式の成績",
   "url": "https://note.com/food_mogmog/n/nd18abe44beba",
