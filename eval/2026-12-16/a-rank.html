@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>馬究 会員ルーム</title>
+<style>
+  body{font-family:sans-serif;background:#0d1b2e;color:#f5f0e1;margin:0;display:flex;min-height:100vh;align-items:center;justify-content:center}
+  .box{background:#16283f;border:1px solid #d4af37;border-radius:12px;padding:32px 28px;max-width:360px;width:90%;text-align:center}
+  h1{color:#d4af37;font-size:22px;margin:0 0 8px}
+  p{font-size:14px;color:#cfc7ab}
+  input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border-radius:8px;border:1px solid #d4af37;background:#0d1b2e;color:#f5f0e1;margin:16px 0 12px}
+  button{width:100%;padding:12px;font-size:16px;border:none;border-radius:8px;background:#d4af37;color:#0d1b2e;font-weight:bold;cursor:pointer}
+  .err{color:#ff8a8a;font-size:14px;min-height:20px}
+</style>
+</head>
+<body>
+<div class="box" id="gate">
+  <h1>🏇 馬究 会員ルーム</h1>
+  <p>このページは暗号化されています。<br>パスワードを入力してください。</p>
+  <input type="password" id="pw" placeholder="パスワード" autocomplete="current-password">
+  <button id="open">開く</button>
+  <div class="err" id="err"></div>
+</div>
+<script>
+const SALT="Y2zlHdPrAvzMhkR5JIMNXg==", IV="zJFoFckI9FF8mwly", DATA="B1Xj6mMDpSe5OpJXZVzF07a9hoPMCtm8uqDk8m8RIWY/iEKTGaC+wh0X/uD8FQ3VxRCis6XOaCr0n+m17UxB1E1z2L9Kbuph4/dmRymjlN8IKTqtnV0RsXay0geHJqiYcYlE5FnpshCwycBCoYaagsZEBYJqHYq5jMRAx+A46V2/3mki+DPg6RXIktEmf9PlXOvyHgqIA+1C4FTCkOsL30JyW2N6+swrQazWIO4CroWQqBEufOoNNBLQGYl4ev+JQz8yz0U0vmgNHguoDMIBcmddRIP2uqbjDdf87oPejd7HPwNuRzphU7Wv2128yHpXzjMPrfCdl2DOIGRIpRtaEIHEtpvidZgkzS7+5abDy/rqYnbEkbBRkNGI96JrbN1KkchBwNfxCbw7ipE3UyN65sINC+o7YZF84fSaYlsWaqY68mNtkAQyxcgLeTUoxE8girRDkNMJW4sif0S1sxVXYlJlu1bRgws38hazAOoAKSeT9ULCmNs4hM4GKvvplx/64AcjXld5x0LDRjwMtLhiPLJVAFI8z4wSTDrunIJ5FR2JuOpY9kKYHqJATQ+Vr7oSZF7Umd4zy5gvV7sNzGBQEDXMeh8+lYXhHze5EOEIA0tRUUd5fkLJws5Jf1z0vZmaPrzQG+HACqTa6FkCY4CTHY91iBPKNTZW9cNKtjW1ZnQnq71SHWPFjK4+RzCqlRV2Ot6LFG9bT+oQqliSclCsZVpaz55lLCZB55mCa/7O6qalS6Ah+XeAh76145LIbo4HSpAZ4Fx5TtlaxIkiExO4d0V3yVgM9wNXI702MjODjK84NINaLuMtXcVXE3TX4715kde8oN45gaeYGcu4wx1IELLdoWGjUDeVh0g2wbuwCXAAC/OL9qqMXhb90z5cRwuGDnBRvYCRBBjiF4/rMT4kUm+6/I4aT4NaWxyUueb17IzSt42L+bwJ1SBbNtOiOt5/8nserUz0Afksk45AFeH2XmCYhz1W1ltkyo/9IAgsRz8yrcA7VC/aYZJVMJc2jCqljx55OwKKLRFTRn6S29Cw3rvo2dg+E7CCj2kRUiFqqeetKDg/Ua/8WmDVyG+cQH87cPc17nQ+bcug/N8nvfeT+K8wi4Q4p1TfTocr57EevbAcnR7zsiw0ehIsc0phoGqdHwQEUyLlHMAdqIEkSE22chWw43permYC4goILCL7/jIfNs17aXwzTC8+ag+JBCmLeuR2X7HGPTRDbty73kUDzV13Y6AmZHcoZSzqLrYYRuSyKQTl9cgli57YdE0Qp+V95Ytg81nrI00ksogZh3VOMD8CKMgoxJQ0w4tvhrLR80Dczn/rWVWC0MenquCqIh5rb//5K8dFDtsi4HcAOpZjqr5hcFmJJFQ9S7w7NfFbX7eu6mYDr4TnZVnFFnCzV6kOCg+Jeu4qU0BgLKfn0zk6yzdRpDMzNtRyquPM5nc83w==", ITER=310000;
+const fromB64 = (s) => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function tryOpen() {
+  const pw = document.getElementById('pw').value;
+  const err = document.getElementById('err');
+  err.textContent = '';
+  try {
+    const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveKey']);
+    const key = await crypto.subtle.deriveKey(
+      {name:'PBKDF2', salt: fromB64(SALT), iterations: ITER, hash:'SHA-256'},
+      base, {name:'AES-GCM', length:256}, false, ['decrypt']);
+    const plain = await crypto.subtle.decrypt({name:'AES-GCM', iv: fromB64(IV)}, key, fromB64(DATA));
+    document.body.innerHTML = new TextDecoder().decode(plain);
+    document.body.style.display = 'block';
+  } catch (e) {
+    err.textContent = 'パスワードが違います';
+  }
+}
+document.getElementById('open').addEventListener('click', tryOpen);
+document.getElementById('pw').addEventListener('keydown', (e) => { if (e.key === 'Enter') tryOpen(); });
+</script>
+<script data-goatcounter="https://keiba-bakyu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
