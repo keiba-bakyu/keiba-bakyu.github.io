@@ -1,5 +1,49 @@
 [
- {"model":"馬究","price":0,"title":"【結果検証】12月19日 馬究3方式の成績","url":"https://note.com/food_mogmog/n/n093a52399abd","published_at":"2026-12-20T09:31:00+09:00","races":["中京","阪神","中山","高知","佐賀"],"kind":"無料・結果検証"},{"model": "馬究", "price": 0, "title": "【結果検証】12月18日 馬究3方式の成績", "url": "https://note.com/food_mogmog/n/n591d52b7995c", "published_at": "2026-12-19T09:38:00+09:00", "races": ["園田", "笠松", "川崎"], "kind": "無料・結果検証"}, {
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月20日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n3a11cafdc93e",
+  "published_at": "2026-12-21T09:31:00+09:00",
+  "races": [
+   "中京",
+   "阪神",
+   "中山",
+   "水沢",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月19日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n093a52399abd",
+  "published_at": "2026-12-20T09:31:00+09:00",
+  "races": [
+   "中京",
+   "阪神",
+   "中山",
+   "高知",
+   "佐賀"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
+  "model": "馬究",
+  "price": 0,
+  "title": "【結果検証】12月18日 馬究3方式の成績",
+  "url": "https://note.com/food_mogmog/n/n591d52b7995c",
+  "published_at": "2026-12-19T09:38:00+09:00",
+  "races": [
+   "園田",
+   "笠松",
+   "川崎"
+  ],
+  "kind": "無料・結果検証"
+ },
+ {
   "model": "馬究",
   "price": 0,
   "title": "【結果検証】12月17日 馬究3方式の成績",
