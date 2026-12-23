@@ -1,5 +1,38 @@
 [
  {
+  "model": "明翔式",
+  "price": 398,
+  "title": "12月24日 名古屋4R 12:40 明翔式単独精査｜ワイド1点",
+  "url": "https://note.com/food_mogmog/n/n71cb3f3856b6",
+  "published_at": "2026-12-24T08:32:00+09:00",
+  "races": [
+   "名古屋"
+  ],
+  "kind": "単独"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "12月24日 園田7R 14:00 明翔式単独精査｜ワイド1点",
+  "url": "https://note.com/food_mogmog/n/n2fe62f9d91b3",
+  "published_at": "2026-12-24T08:27:00+09:00",
+  "races": [
+   "園田"
+  ],
+  "kind": "単独"
+ },
+ {
+  "model": "明翔式",
+  "price": 398,
+  "title": "12月24日 園田3R 11:45 明翔式単独精査｜ワイド1点",
+  "url": "https://note.com/food_mogmog/n/n2ac8d1aa8ebe",
+  "published_at": "2026-12-24T08:21:00+09:00",
+  "races": [
+   "園田"
+  ],
+  "kind": "単独"
+ },
+ {
   "model": "馬究",
   "price": 0,
   "title": "【結果検証】12月22日 馬究3方式の成績",
