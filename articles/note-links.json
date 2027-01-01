@@ -2,7 +2,22 @@
  {
   "model": "馬究",
   "price": 0,
-  "title": "【結果検証】12月30日 馬究3方式の成績",
+  "title": "【結果検証】12月31日 馬究3方式の成績",
+    "url": "https://note.com/food_mogmog/n/nee0c610d2290",
+    "published_at": "2027-01-01T09:34:00+09:00",
+    "races": [
+      "笠松",
+      "水沢",
+      "園田",
+      "大井",
+      "高知"
+    ],
+    "kind": "無料・結果検証"
+  },
+  {
+    "model": "馬究",
+    "price": 0,
+    "title": "【結果検証】12月30日 馬究3方式の成績",
   "url": "https://note.com/food_mogmog/n/nb094ea15ef22",
   "published_at": "2026-12-31T09:36:00+09:00",
   "races": [
